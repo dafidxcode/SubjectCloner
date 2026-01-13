@@ -1,0 +1,7 @@
+{
+  "name": "Subject Cloner - AI Identity Studio",
+  "description": "Kloning subjek atau karakter secara otomatis dengan teknologi Gemini Flash. Buat gambar dan video dari satu referensi.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
